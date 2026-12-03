@@ -2,9 +2,19 @@
 
 > Package changelog.
 
-<section class="release" id="unreleased">
+<section class="release" id="v0.6.0">
 
-## Unreleased (2026-11-24)
+## 0.6.0 (2026-12-03)
+
+No changes reported for this release.
+
+</section>
+
+<!-- /.release -->
+
+<section class="release" id="v0.5.2">
+
+## 0.5.2 (2026-12-03)
 
 <section class="features">
 
